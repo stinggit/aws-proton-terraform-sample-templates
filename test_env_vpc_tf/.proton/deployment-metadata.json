@@ -1,0 +1,10 @@
+{
+  "deploymentId" : "d9edc494-4ab2-43f4-9d4e-99faf30482d8",
+  "isResourceDeleted" : false,
+  "resourceMetadata" : {
+    "arn" : "arn:aws:proton:us-east-1:536697261628:environment/test_env_vpc_tf",
+    "templateArn" : "arn:aws:proton:us-east-1:536697261628:environment-template/vpc-env",
+    "templateMajorVersion" : "1",
+    "templateMinorVersion" : "0"
+  }
+}
